@@ -132,11 +132,11 @@ The analysis followed the following workflow:
 
 maryland-covid-health-disparities/
 
-├── dashboard/
-├── data/
-├── images/
-├── notebooks/
-├── reports/
+├── dashboard
+├── data
+├── images
+├── notebooks
+├── reports
 └── README.md
 
 ---
