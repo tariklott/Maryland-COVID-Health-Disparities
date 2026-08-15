@@ -20,9 +20,9 @@ The goal was to investigate how socioeconomic conditions, demographic characteri
 
 ## Dashboard Preview
 
-*(Dashboard screenshot coming soon)*
+![Maryland COVID-19 Health Disparities Dashboard](images/Dashboard_overview_1.png)
 
-![Dashboard](images/dashboard-overview.png)
+*Interactive Power BI dashboard examining county-level social determinants of health and COVID-19 outcomes across Maryland.*
 
 ---
 
