@@ -107,11 +107,23 @@ The analysis followed the following workflow:
 
 ## Key Findings
 
-- Diabetes prevalence showed one of the strongest positive relationships with COVID-19 mortality.
-- Counties with lower median household income generally experienced higher COVID-19 death rates.
-- Higher poverty levels were associated with worse COVID-19 outcomes.
-- Higher vaccination rates were associated with lower COVID-19 mortality.
-- Significant geographic disparities existed across Maryland counties.
+## Key Findings
+
+- **Diabetes Prevalence:** Adult diabetes prevalence demonstrated a strong positive correlation with COVID-19 mortality (r = 0.81), highlighting the relationship between chronic disease burden and adverse health outcomes.
+
+- **Median Household Income:** Median household income demonstrated a strong negative correlation with COVID-19 mortality (r = -0.79), with lower-income counties generally experiencing higher death rates.
+
+- **Poverty:** Counties with higher poverty rates experienced higher COVID-19 mortality (r = 0.64), highlighting socioeconomic disparities in pandemic outcomes.
+
+- **Vaccination Rates:** Higher vaccination rates were strongly associated with lower COVID-19 mortality (r = -0.72), but demonstrated a considerably weaker relationship with COVID-19 case rates (r = -0.15).
+
+- **Regression Analysis:** Diabetes prevalence and median household income were identified as statistically significant predictors of COVID-19 mortality, while unemployment was a significant predictor of COVID-19 case rates.
+
+- **Geographic Disparities:** COVID-19 outcomes varied considerably across Maryland counties, with Allegany, Washington, and Dorchester experiencing above-average mortality rates, while Howard and Montgomery experienced some of the lowest mortality rates.
+
+These findings highlight the importance of incorporating social determinants of health and chronic disease indicators into public health planning and healthcare decision-making.
+
+*The statistical analysis focused on 2021–2022 due to data completeness. Observed county-level associations do not establish causation.*
 
 ---
 
