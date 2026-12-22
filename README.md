@@ -130,7 +130,7 @@ between socioeconomic factors, chronic health conditions,
 demographic characteristics, and COVID-19 outcomes across
 Maryland counties.
 
-![Correlation Heatmap](images/correlation_heatmap.png)
+![Correlation Heatmap](images/Correlation_heatmap.png)
 
 **Key Observations:**
 
