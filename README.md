@@ -123,7 +123,34 @@ The analysis followed the following workflow:
 
 These findings highlight the importance of incorporating social determinants of health and chronic disease indicators into public health planning and healthcare decision-making.
 
+### Correlation Analysis
+
+A correlation matrix was developed to evaluate the relationships
+between socioeconomic factors, chronic health conditions,
+demographic characteristics, and COVID-19 outcomes across
+Maryland counties.
+
+![Correlation Heatmap](images/correlation_heatmap.png)
+
+**Key Observations:**
+
+- Adult diabetes prevalence demonstrated the strongest positive
+  correlation with COVID-19 mortality (r = 0.81).
+- Median household income demonstrated a strong negative
+  correlation with COVID-19 mortality (r = -0.79).
+- Poverty and high blood pressure prevalence were positively
+  correlated with COVID-19 mortality (r = 0.64 and 0.60).
+- Unemployment demonstrated a strong positive correlation
+  with COVID-19 case rates (r = 0.74).
+- Median household income and poverty exhibited a strong
+  negative correlation (r = -0.90), highlighting the need
+  to address multicollinearity during feature selection.
+
+These findings informed feature selection for subsequent
+regression modeling.
+
 *The statistical analysis focused on 2021–2022 due to data completeness. Observed county-level associations do not establish causation.*
+
 
 ---
 
