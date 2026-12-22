@@ -122,7 +122,6 @@ The analysis followed the following workflow:
 - NumPy
 - scikit-learn
 - Power BI
-- DAX
 - Matplotlib
 - Jupyter Notebook
 
