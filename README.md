@@ -12,6 +12,10 @@ The goal was to investigate how socioeconomic conditions, demographic characteri
 
 ---
 
+## Project Status
+
+The core analysis and Power BI dashboard are complete. This repository is actively being developed to include additional statistical visualizations, Python notebooks, data documentation, and interactive dashboard accessibility.
+
 ## Research Question
 
 > To what extent are county-level social predictors of health associated with COVID-19 incidence, mortality, and vaccination rates across Maryland counties?
